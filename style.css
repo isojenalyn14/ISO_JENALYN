@@ -2,20 +2,19 @@
 margin: 0;
 padding: 0;
 } 
-header{
-font-family: 'lexend deca';
-background-color: white; } 
+
 
 body { 
  
 background-image: url("fro\ my\ background.jpg"); 
 background-repeat: no-repeat;
 background-size: cover; 
+
 } 
 
 .grid-container > div { 
  font-size: 30px; 
- outline: 5px solid rgb(230, 119, 215); 
+ 
 } 
 
 .grid-container { display: grid; 
@@ -179,6 +178,7 @@ transition: 0.3s;
 
 @media screen and (max-width: 480px) {
   body {
+    height: 100dvh;
     overflow-x: hidden;
   }
 
@@ -220,7 +220,7 @@ transition: 0.3s;
   }
 
   #logo {
-    font-size: 50px;
+    font-size: 30px;
     margin: 0;
     background-image: url("design.jpg");
     background-size: cover;
@@ -312,7 +312,10 @@ transition: 0.3s;
 
 }
 @media screen and (min-width: 481px) and (max-width: 900px) {
-  
+  body{
+    height: 200dvh;
+    overflow-x: hidden;
+  }
   .navbar {
     display: flex;
     flex-direction: row-reverse; 

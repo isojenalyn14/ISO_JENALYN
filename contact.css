@@ -25,28 +25,28 @@ body{
 
 s.about-container .text-content {
   display: flex;
-  flex-direction: column;     /* ✅ BINAGSA (one per line) */
-  gap: 15px;                  /* space between boxes */
-  align-items: flex-start;    /* left side (pwede center) */
+  flex-direction: column;     
+  gap: 15px;                  
+  align-items: flex-start;    
 }
 
 .about-container .text-content a {
-  display: block;             /* ✅ box shape */
-  width: 200px;               /* size of box */
+  display: block;             
+  width: 200px;               
   padding: 12px 20px;
-  background: black;          /* box color */
+  background: black;          
   color: white;
-  border-radius: 12px;        /* rounded corners */
+  border-radius: 12px;        
   text-decoration: none;
   font-weight: 600;
   transition: 0.3s ease;
-  text-align: center;         /* ✅ center the text */
+  text-align: center;         
 }
 
 .about-container .text-content a:hover {
-  background: #ffc800;        /* hover color */
+  background: #ffc800;        
   color: black;
-  transform: scale(1.05);     /* subtle animation */
+  transform: scale(1.05);     
 }
 
 
@@ -141,7 +141,8 @@ s.about-container .text-content {
   }
 
    .text-content {
-    width: 90%;                    
+    width: 90%;     
+                   
     font-size: 25px;
   }
   
